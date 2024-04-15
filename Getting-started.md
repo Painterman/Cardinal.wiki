@@ -4,6 +4,8 @@ After that you should choose the pcbs you will use for the build, they are rever
 
 ![Mark](https://github.com/Painterman/Cardinal/assets/10121222/dc083c5d-0893-492b-83c7-6c4fda021563)
 
+![Side up](https://github.com/Painterman/Cardinal/assets/10121222/459019a5-0b42-4832-ae1c-2818724830d7)
+
 Next thing in preparation is preparing the rotary encoders using then. These come with a guide boss next to the contact pins, it should be cut off in order to fin on the footprint, this was necessary to make the pcb reversible.
 
 ![encoder](https://github.com/Painterman/Cardinal/assets/10121222/1ee972e0-3b2d-499c-9e59-f9f09730aa36)
