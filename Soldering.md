@@ -1,10 +1,10 @@
-# Soldering jumpers
+## Soldering jumpers
 
 With each side decided flip the pcbs as most of the soldering will be done on the underside.
 
 First there is a set of bridge pads under the Pro Micro and each encoder/5-way, bridge then with a bit of solder.
 
-# Soldering underside
+## Soldering underside
 
 Next step is to solder the diodes, each of the diodes has the diode symbol and you should solder accordingly. They are really tiny so be careful but there’s enough space around then to solder without much o a problem. 
 
@@ -22,7 +22,7 @@ Finally on the underside solder the battery connector, with the positive pin bei
 
 With the underside of the pcb done you can flip the pcb around and finish the soldering on the other side.
 
-# Soldering upper side
+## Soldering upper side
 
 On top od the pcb you only need to solder the 5-way switch and the reset switch.
 
@@ -30,7 +30,7 @@ The reset switch is also really small and optional, you could also use a key bin
 
 Last to solder is the 5-way switch. To correctly orientate it look at the underside of it and loot at the 2 boss they have under, one is bigger than the other, it should be oriented downward. Solder the big pads around for support and last the contact pins.
 
-# Finishing touches
+## Finishing touches
 
 Now you can put your switches and keycaps, they should fit snugly, if not you can add a bit of double side tape under each switch to hold then better in place. Connect the battery, place under the Pro Micro and insert it in its place and add the case or non slip feet to the pcb.
 
