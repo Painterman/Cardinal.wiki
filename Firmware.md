@@ -1,5 +1,3 @@
-# Uploading firmware
-
 By default Cardinal uses ZMK firmware.
 
 To make your own firmware the first thing is to make a fork of either my built [firmware repository]( https://github.com/Painterman/zmk-config-cardinal) or follow the [guide provided by ZMK]( https://zmk.dev/docs/development/new-shield) to make your own fork from scratch [using my definitions]( https://github.com/Painterman/zmk-config-cardinal/tree/main/boards/shields), this is only recommended if you know how pin definitions and ZMK works, or your are interest in learning how its defined.
