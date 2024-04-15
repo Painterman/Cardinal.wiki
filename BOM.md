@@ -21,3 +21,5 @@ Things you will need to get in order to build your own Cardinal, I ordered most 
 | Case | 2 | (Optional) 3d printed case |
 | Non slip feet | As many as you like| Typical anti slip feet |
 | Tenting | 2 | (Optional) The pcb supports [Tenting Puck]( https://splitkb.com/products/tenting-puck) via 2 holes, but any method of tenting should work fine |
+
+![ordered](https://github.com/Painterman/Cardinal/assets/10121222/56530f24-7ff5-4cf7-a784-cb72b5b5a415)
