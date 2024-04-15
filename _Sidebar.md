@@ -1,0 +1,7 @@
+* [Introduction](https://github.com/Painterman/Cardinal/wiki/Introduction)
+* [Preparations](https://github.com/Painterman/Cardinal/wiki/Preparations)
+* [Tools](https://github.com/Painterman/Cardinal/wiki/Tools)
+* [BOM](https://github.com/Painterman/Cardinal/wiki/BOM)
+* [Getting Started](https://github.com/Painterman/Cardinal/wiki/Getting_started)
+* [Soldering](https://github.com/Painterman/Cardinal/wiki/Soldering)
+* [Firmware](https://github.com/Painterman/Cardinal/wiki/Firmware)
