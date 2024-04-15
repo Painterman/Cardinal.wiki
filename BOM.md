@@ -3,7 +3,7 @@ Things you will need to get in order to build your own Cardinal, I ordered most 
 
 | Part      | Quantity | Notes| 
 | :-------------- | :---: | :------ |
-| PCB | 2 | Use your preferred pcb manufacturing service, the size of the pcbs is 135x100, the default ordering quantity from China is usually 5, so with one order you could make 2 keyboards |
+| PCB | 2 | Use your preferred pcb manufacturing service, the size of the pcbs is 135x100 and the thickness should be 1.6mm with regular options and the colors you whant, the default ordering quantity from China is usually 5, so with one order you could make 2 keyboards |
 | Pro Micro footprint microcontroller | 2 | Designed with [Nice!Nano]( https://nicekeyboards.com/nice-nano/) in mind, I’m using ProMicro NRF52840, but any other controller with Bluetooth and a Pro Micro footprint should work |
 | Sockets for Pro Micro |    | (Optional) Its recommended to socket your Pro Micro so in case it fails you can change it or reuse it for future builds, here’s a guide on how to socket it, but there are multiples on github/youtube https://filterpaper.github.io/socket-mcu.html |
 | Choc key switches | 42 or less | You have the option to breakaway the extra pinkie column so order accordingly |
