@@ -10,7 +10,7 @@ Things you will need to get in order to build your own Cardinal, I ordered most 
 | Choc hot swap sockets | Same as switches | 1 per key|
 | 1N4148WS SOD123 diodes | 48 or less | 1 per key, 2 per half for encoders and 2 for 5 way switch | 
 | EVQWGD001 rotary encoders | 4 or less | These are expensive and only found on Ebay/Aliexpress , order as many as you need|
-| SKRHACE010 5-way switch | 2 or less | There are 4 switches in the SKRHA family, the difference is mainly the rating and operating force, here is the dataset : [SKRHA](https://www.mouser.com/datasheet/2/15/SKRH-1370966.pdf)|
+| SKRHADE010/SKRHABE010  5-way switch | 2 or less | There are 4 switches in the SKRHA family, the difference is mainly the rating and operating force and the boss, here is the dataset : [SKRHA](https://www.mouser.com/datasheet/2/15/SKRH-1370966.pdf)|
 | On/Off switch MSK-12C02 | 1 | Off to the right, on to the left, same on both halves |
 | Lipo battery | 2 | You can use any you want, I like the 301230 size so it fits under the Pro Micro, but a bigger battery and a case it’s also a great option |
 | Screens| 2 | (Optional) You can go for any i2c oled screen you want, with the most typical being the 128x32 i2C SSD1306, or go for the much nicer [Nice!View]( https://nicekeyboards.com/nice-view/)
